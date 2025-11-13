@@ -90,7 +90,63 @@ Pacote Malicioso Formatados: Um pacote é uma coleta de dados que fui entre uma 
 
 Quantidade esmagadora de trafego: quando uma rede, hosy ou aploicativo recebe uma enorme quantidade de dados a uma taxa que não consegueprocessar. Isso causa uma desaceleração na transmissão ou resposta ou uma falha em um dispositivo ou serviço.
 
-                                                   DOS Distribuida
+                                                  * DOS Distribuida
+
+Um ataque de negação de serviços distribuida (DDOS) e semelhante a um ataque de negação de serviço (DOS), mas é proveniente de varias fontes. 
+
+° Um invasor cria uma rede (Botnet) de hosts infectados chamados zumbis que são controlados por sistemas de tratamento;
+° Os computadores zumbis examinam e infectam constantemente mais hosts, criando mais zumbis;
+° Quando esta pronto, o hacker instrui o sistema controlador, para fazer com que o botnet de zumbins execute um ataque de negação de serviço distribuido (DDOS).
+
+                                                     Botnet
+Um computador bot normalmente é infectado ao visitar um site, abrir um anexo de e-mail ou abrir um arquivo de midia infequetado. Uma Botnet e um grupo de robo(Bots), conectando pela internet com a capacidade de ser controlado por um individo ou grupo mal-intencionado. Ela pode ter centenas de milhares, de bots que normalmente são controlados po meio de um servidor de comando e controle. Esses robos podem ser acionados para distribuir malware spam ou executar aqtaques de senha de foeça bruta. Os cibercriminosos alugam batnets para terceiros para fins nefastos.
+
+1. Os Bots infectados tentam se comunicar com um host de comando na internet;
+2. O filtro de botnet do cisco firewall é um recurso que detecta o trafego proveniente de dispositivos infectados como o codigo mal-intencionado do botnet;
+3. O serviço cisco security intelligence operantians (SIO) na nuvem envia os filtros atualizados para o firewall, que correspondem ao trafego de novos botnets conhecidos;
+4. Os alertas são enviados a equipe de segurança interna da cisco para notifica-las sobre os dispositivos infectados que estão gerando trafego mal-itencionado, para que possam evitar mitigar e corrigir esses problemas.
+
+                                                       Ataques no Caminho
+
+Man-in-the-middle(MITM):Ele acontece quando uma fraude digital assume o controle de um dispositivo sem o conhecimento do usuario. Com esse nivel de acesso, o invasor pode interceptar e capturar informações do usuario antes de transmitir-las ao destino desejado. Esses tipos de ataque costumam ser usados toubar informações financeiras
+
+Man-in-the-mobile(MITMO): E um tipo de ataque usado para assumir o controle do dispositivo movel de usuarios. Quando infectado, o dispositivos movel e instruido a capturar informações do usuario e enviar-las aos invasore. O ZEUS e um otimo exemplo.
+
+                                                     Envenenamento por SEO
+
+voce provavelmente já ouviu falar em otimização de mecanismos de pequisa ou SEO, que, em de uma empresa para que obtenha maior visibilidade. Nos Resultados dos mecanismos de pesquisas.
+
+Envenenamento por SEO: Os invasores tiram provito de termos de pesquisa populares e usam para sites fradulentos para posições mais altas nos resultados de pesquisa. Essa tecnica e chamada de envenenamento de SEO. O objetivo mais comum do evenenamento de SEO e aumenta o trafego para que sites maliciosos que podem hospedor malware ou tentar engenharia social.
+
+SEO:E uma conjunto de tecnicas para melhorar o posicionamento de um site nos resultados organicos de matores de busca como o google com objetivo de aumentar a visibilidade e o trafego qualificado.
+
+                                             Quebra de senha de Acesso a Rede WI-FI
+
+Alguns hacker podem tentar usar a engenharia social para manipular um colaborador da empresa para manipular um colaborador da empresa para obter acesso a rede WI-FI por isso sempre tomar cuidado. Alguns usam ataques de força bruta, testando possiveis combinações para adivinhar a senha outros conseguem identificar senhas não criptografadas ouvindo e capturando os pacotes enviados na rede.
+
+                                                         Ataque de Senhas
+
+Alguns hackers podem tentar usar a engenharia social para manipular um colaborador de empresa para obter acesso a rede WI-FI por isso sempre tomar cuidado. Alguns usam ataques de força bruta, testando possiveis combinações para adivinhar a senha grafadas ouvindo e capturando os pacotes enviados na rede.
+
+Disparo continuo de senhas: Essa tecnica e usada para obter um acesso a um sistema ao pulverizar algumas senhas com frequencia em um grande numero de contar. Por exemplo um criminoso usa "passaword123" com muitos nomes de usuario antes de tentar novamente com uma segunda senha comumente usada, como 'querty'. Essa tecnica permite que o crime não seja dectado ao enviar bloqueios de conta frequente.
+
+Ataque de Dicionario: Um Hacker, tentar sistematicamente cada palavra do dicionario ou uma lista de palavras usadas com frequencia como senha, na tentativa de invadir uma conta protegida por senha.
+
+Ataques de Força Bruta: Os ataques de força bruta vem um invasor usando todas as combinações possiveis de letras numeros e simbolos no espaço de senha ate acertar.
+
+Ataque do Arco-iris: As senhas em um sistema de computador não são armazenados como texto sem formação, mas como valores de hash(valores Numericos que identificam execlusivamente os dados). Uma tabela do arco-iris é uma frade dicionario hashes pre-computados e as senhas das quais eles foram calculados.
+
+Interceptação de Trafego: Texto sem formatação ou senhas sem criptografia podem ser facilmente lidos por outras pessoas em maquina interceptando comunicações. Se voce amazenar uma senha em texto claro e legivel, qualquer pessoa que tenha acesso a sua contar ou dispositivo, autorizado ou não autorizado, podera lê-la.
+
+                                                Ameaças Percistentes Avançadas
+
+Os atacantes conseguem infiltrar-se atraves de ameaças percistentes avançadas(APIs) uma operação multifasica, de logo prezo, fustia e sofisticada contra um alvo especifico. Por esses motivos, um atacante individual geralmente não possui as habilidades os recursos ou a pessestencia necessarios para executar APTs. Devido a complexidade e o nivel de habilidade necessario para realizar um ataque desse tipo, um APT geralmente e bem financiado e normalmente tem como alvo organização ou noção por motivos comerciais ou politicos.
+
+                                              Vulnerabilidades Hadware 
+
+Esse tipo de ataque afeta o fisico da maquina. Por exemplo a memoria RAM consite basicamente em muitos capacitores intalados muito proximos um do outro. E existe para a falha que com base nela foi criado exploit chamando Rawhammer. Ao Acessar repetidamente uma linha de memoria, a exploração do Rawhammer acionar interferencia eletricas que eventualemnte corrompem os dados amazenados na RAM
+
+Meltdown e Spectre: Eles são duas vulnerabilidades hardware que afetam quase todas as unidades de processamento central (CPUs). Os invasores que exploram essas vulnerabilidades podem ler toda a memoria de um determinado sistema (Melldown), bem como os dados manipulados outra aplicações(spectre). As explorações de vulnerabilidade meltdown e spectre são conhecidos como ataques de canal lateral( as informações são obtivos com implementarção de um sistema de computador). Eles tem a capacidade de comprometer grandes quantidades de dados de memoria, por que os ataques podem ser executados varios vezes em um sistema com muito pouca possibilidade de falha ou outro erro.
 
 
 
@@ -98,6 +154,9 @@ Quantidade esmagadora de trafego: quando uma rede, hosy ou aploicativo recebe um
 
 
 
+
+
+ 
 
 
 
