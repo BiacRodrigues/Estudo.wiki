@@ -90,7 +90,7 @@ Pacote Malicioso Formatados: Um pacote é uma coleta de dados que fui entre uma 
 
 Quantidade esmagadora de trafego: quando uma rede, hosy ou aploicativo recebe uma enorme quantidade de dados a uma taxa que não consegueprocessar. Isso causa uma desaceleração na transmissão ou resposta ou uma falha em um dispositivo ou serviço.
 
-                                                  * DOS Distribuida
+                                                   DOS Distribuida
 
 Um ataque de negação de serviços distribuida (DDOS) e semelhante a um ataque de negação de serviço (DOS), mas é proveniente de varias fontes. 
 
@@ -151,7 +151,53 @@ Meltdown e Spectre: Eles são duas vulnerabilidades hardware que afetam quase to
 
 
 
+                                                                   Vulnerabilidades de Software
 
+As vulnerabilidades de software geralmente são alteradas por erros no sistema operacional ou no código do aplicativo. A vulnerabilidade SYNful Knock permitiu que os invasores ganhassem o controle de roteadores de nivel empresarial, como os roteadores Cisco ISR antigos, dos quais poderiam monitorar toda a comunicação de rede e infectar outros dispositivos de rede. 
+Tal vulnerabilidade foi introduzida no sistema quando uma versão alterada do IOS(Internetwork Operating System) foi instalada em roteadores. Para evitar isso, verifique sempre a verificação da imagem do IOS baixada e limite o acesso fisico do equipamento somente ao pessoal autorizado.
+
+
+                                           Categorizando as vulnerabilidades de software
+
+A maioria das vulnerabilidades de segurança de software está enquadrada em várias categorias principais.
+
+Selecione os títulos para descobrir o que são.
+
+Estouro de Buffer: Os buffers são áreas de memória alocadas em um aplicativo. Uma vulnerabilidade ocorre quando os dados são gravados além dos limites de um buffer. Ao alterar os dados além dos limites de um buffer, o aplicativo pode acessar a memória alocada para outros processos. Isso pode levar a uma falha no sistema ou comprometimento de dados ou fornecer escalonamento de privilégios.
+
+Entrada Não Validada: Os programas geralmente bloqueiam a entrada de dados, mas esses dados recebidos podem ter conteúdo malicioso, projetado para forçar o programa a se comportar de maneira não intencional. 
+Por exemplo, considere um programa que recebe uma imagem para processamento. Um usuário mal-intencionado pode criar um arquivo de imagem com dimensões de imagem inválidas. As dimensões criadas de forma mal-intencionada podem forçar o programa a alocar buffers de tamanhos incorretos e inesperados.
+
+Condição de Corrida: Esta vulnerabilidade descreve uma situação em que a saída de um evento depende de saídas ordenadas ou cronometradas. Uma condição de execução torna-se uma fonte de vulnerabilidade quando os eventos programados ou cronometrados necessários não ocorrem na ordem correta ou na sincronização correspondente.
+
+Fragilidade nas Praticas de Segurança: Sistemas e dados fornecidos podem ser protegidos por meio de técnicas como autenticação, autorização e criptografia. Os desenvolvedores devem manter o uso de técnicas de segurança e bibliotecas que já foram criadas, testadas e verificadas e não devem tentar criar seus próprios algoritmos de segurança. É provável que elas apresentem novas vulnerabilidades.
+
+Problemas de Controle de Acesso: O controle de acesso é o processo de controlar quem faz o quê e abrange desde o gerenciamento do acesso físico ao equipamento até ditar quem tem acesso a um recurso, como um arquivo, e o que pode ser feito com ele, como ler ou alterar o arquivo. Muitas vulnerabilidades de segurança são criadas com o uso indevido de controles de acesso.
+Quase todos os controles de acesso e as práticas de segurança poderão ser superados se o invasor tiver acesso físico ao equipamento de destino. Por exemplo, não importa as configurações de permissão em um arquivo, um hacker pode ignorar o sistema operacional e ler os dados diretamente do disco. Para proteger a máquina e os dados que ela contém, o acesso físico deve ser restrito e as técnicas de criptografia devem ser usadas para proteger dados contra roubo ou danos.
+
+                                                           Atualizações de software
+                             
+O objetivo das atualizações de software é sempre estar atualizado e evitar a exploração de vulnerabilidades. A Microsoft, Apple e outros fabricantes de sistemas operacionais lançam patches e atualizações quase todos os dias, e aplicativos como navegadores da web, aplicativos móveis e servidores da web são frequentemente atualizados pelas empresas ou organizações responsáveis ​​por eles.
+Apesar de as empresas se esforçarem muito para encontrar e corrigir vulnerabilidades de software, novas vulnerabilidades são descobertas regularmente. Embora algumas empresas tenham equipes de testes de penetração exclusivas para pesquisar, localizar e corrigir vulnerabilidades de software, antes que elas possam ser exploradas, os pesquisadores de segurança de terceiros também são especializados em descobrir essas vulnerabilidades.
+
+                                                              Criptomoeda
+
+A criptomoeda é o dinheiro digital que pode ser usado para comprar produtos e serviços, usando técnicas de criptografia fortes para proteger transações on-line. Bancos, governos  e até mesmo empresas como a Microsoft e a AT&T  estão muito cientes de sua importância e estão entrando na onda das criptomoedas!
+       
+° Os proprietários de moedas criptografadas guardam seu dinheiro em “carteiras” virtuais e criptografadas. Quando uma transação ocorre entre os proprietários de duas carteiras digitais, os detalhes são registrados em um sistema de contabilidade descentralizado de contabilidade ou blockchain(é um registro digital descentralizado, imutável e transparente que armazena transações em blocos interligados em uma cadeia, protegida por criptografia.). Isso significa que é realizado com certo grau de anonimato e é autogerenciado, sem interferência de terceiros , como bancos centrais ou entidades governamentais.
+
+°Aproximadamente a cada dez minutos, computadores especiais coletam dados sobre as últimas transações de criptomoeda, transformando-os em quebra-cabeças matemáticos para manter a confidencialidade.Essas transações são então verificadas através de um processo técnico e altamente complexo conhecido como “mineração”. Essa etapa normalmente envolve um exército de “mineradores” trabalhando em PCs avançados para resolver quebra-cabeças matemáticos e autenticar transações.
+
+°Uma vez verificado, o razão é atualizado e copiado e disseminado eletronicamente em todo o mundo para qualquer pessoa que pertence à rede blockchain, concluindo com eficiência uma transação.
+
+                                                                Cryptojacking
+O cryptojacking é uma ameaça emergente que se esconde no computador, telefone celular, tablet, laptop ou servidor do usuário, usando os recursos dessa máquina para "extrair" moedas criptografadas sem o consentimento ou conhecimento do usuário .
+
+Muitas vítimas de cryptojacking nem sabiam que tinham sido invadidas até que fosse tarde demais! Curiosidade O termo combina "cripto" (de criptomoeda) e "jacking" (de hijacking, que significa sequestro em inglês). 
+
+                                 Proteger seus dispositivos de computação
+
+Seus dispositivos de computação são o portal para sua vida online, armazenando muitos dos seus dados pessoais. Portanto, é importante proteger a segurança dos seus dispositivos.
 
 
 
