@@ -151,6 +151,13 @@ Meltdown e Spectre: Eles são duas vulnerabilidades hardware que afetam quase to
 
 
 
+
+
+
+
+
+
+
                                                                    Vulnerabilidades de Software
 
 As vulnerabilidades de software geralmente são alteradas por erros no sistema operacional ou no código do aplicativo. A vulnerabilidade SYNful Knock permitiu que os invasores ganhassem o controle de roteadores de nivel empresarial, como os roteadores Cisco ISR antigos, dos quais poderiam monitorar toda a comunicação de rede e infectar outros dispositivos de rede. 
@@ -199,20 +206,61 @@ Muitas vítimas de cryptojacking nem sabiam que tinham sido invadidas até que f
 
 Seus dispositivos de computação são o portal para sua vida online, armazenando muitos dos seus dados pessoais. Portanto, é importante proteger a segurança dos seus dispositivos.
 
+Ative o Firewall: Você deve usar pelo menos um tipo de firewall (firewall de software ou de hardware em um roteador) para proteger seu dispositivo contra acesso não autorizado. O firewall deve estar ativado e atualizado constantemente para evitar que hackers acessem seus dados pessoais ou da empresa.
+
+Instalar Antivirus e Antipyware: Os softwares mal-intencionados, como vírus e spyware, são projetados para obter acesso não autorizado ao computador e aos dados. Uma vez instalado, o vírus pode destruir os dados e tornar seu computador mais lento. Eles podem até assumir o controle do computador e transmitir e-mails de spam usando uma conta. O spyware pode monitorar suas atividades on-line, coletar informações pessoais ou produzir anúncios pop-up indesejados no navegador da Web, enquanto você estiver on-line.
+
+Gerencie seu Sistema Operacional e Navegador:Os hackers estão sempre tentando aproveitar as vulnerabilidades que podem existir no sistema operacional (como o Microsoft Windows ou macOS) ou no navegador da Web (como o Google Chrome ou o Apple Safari).Portanto, para proteger seu computador e seus dados, você deve definir as configurações de segurança em seu computador e navegador para nível médio ou superior. Você também deve atualizar regularmente o sistema operacional do seu computador, incluindo o navegador da web, baixar e instalar patches de software e atualizações de segurança mais recentes dos fornecedores.
+
+Configurar Proteção por Senha: Todos os seus dispositivos de computação, incluindo PCs, laptops, tablets e smartphones, devem ser protegidos por senha para evitar acesso não autorizado. Qualquer informação armazenada, especialmente dados sensíveis ou acessíveis, deve ser criptografada. Você só deve armazenar as informações necessárias em seu dispositivo móvel, para o caso de ser roubado ou perdido.Lembre-se, se algum de seus dispositivos for comprometido, os criminosos podem acessar todos os seus dados por meio de seu provedor de serviços de armazenamento em nuvem, como iCloud ou Google Drive.
+
+**Confira o [Shodan](https://www.shodan.io/) , um scanner de dispositivo de IoT baseado na Web que ajuda a identificar dispositivos vulneráveis ​​na Internet.**
 
 
+                           Segurança de rede sem fio em casa
+
+As redes sem fio permitem que dispositivos habilitados para Wi-Fi, como laptops e tablets, se conectem à rede por meio de um identificador de rede predefinido, conhecido como identificador de conjunto de serviço (SSID). Embora um roteador sem fio possa ser configurado para não transmitir o SSID, isso não deve ser considerado segurança adequada para uma rede sem fio.
+
+Os hackers terão certeza do SSID predefinido e da senha padrão. Portanto, esses detalhes devem ser alterados para evitar que invasores entrem na rede sem fio doméstico. Além disso, você deve criptografar a comunicação sem fio habilitando a segurança wireless e o recurso de criptografia WPA2 em seu roteador sem fio. Mas tenha certeza de que, mesmo com a criptografia WPA2 habilitada, uma rede sem fio ainda pode ser vulnerável.
+
+Essa vulnerabilidade pode ser explorada por ataques de reinstalação de chaver(KRACKs) por invasores. Em termos simples, os invasores interrompem a criptografia entre um roteador wireless e um dispositivo sem fio, dando-lhes acesso aos dados da rede.
+
+Para mitigar essa situação, voce deve:
+
+°Atualize todos os dispositivos sem fio, como roteadores, laptops e dispositivos moveis, asseim que as atualizações de segurança estiverem disponiveis;
+°Usar uma conexão com fio para todos os dispositivos com uma placa de interface de rede com fio(NIC)
+°Use um serviço confiavel de rede virtual privada(VPN) para acessar uma rede sem fio.
+
+KRACK: Ele engana dispositivos Wi-Fi para que usem a criptografia de forma insegura, permitindo que um invasor leia (e, em alguns casos, manipule) os dados transmitidos pela rede. Explora uma falha no protocolo de segurança WPA2 (Wi-Fi Protected Access II), amplamente utilizado para proteger redes Wi-Fi. 
+
+                                   Riscos públicos de Wi-Fi
+
+Quando você estiver longe de casa, poderá acessar suas informações online e navegar na Internet por meio de redes sem fio público ou pontos de acesso wi-fi. No entanto, há alguns riscos envolvidos, o que significa que é melhor não aceder ou enviar nenhuma informação pessoal ao utilizar o Wi-Fi público.
+
+Você deve sempre verificar se seu dispositivo não está configurado para compartilhamento de arquivos e mídia e se requer autenticação do usuário com criptografia.
+
+Você também deve usar um serviço de VPN criptografado para evitar que outras pessoas interceptem suas informações (conhecidas como "eavesdropping" ou "escutas") em uma rede pública sem fio. Esse serviço oferece acesso seguro à Internet, criptografando a conexão entre o dispositivo e o servidor VPN. Mesmo que os hackers interceptem uma transmissão de dados em um túnel VPN criptografado, eles não serão capazes de decifrá-la.
+
+                                  Usando uma frase secreta
+
+Para evitar o acesso não autorizado aos dispositivos, considere usar frase secreta em vez de senhas. Uma frase secreta geralmente tem o formato de uma frase ("Acat th @ tlov3sd0gs."), tornando mais fácil para você se lembrar. E como é mais do que uma senha típica, é menos vulnerável a ataques de força bruta ou de dicionário.
+
+
+Escolha uma afirmação que seja significativa para voce --> Adicione caracteres especiais como !@#$%^&*() --> Quanto mais tempo melhor --> Evite declarações comuns ou famosas, por exemplo letras de uma musica popular.
+
+                                 Diretrizes de Senha
+O Instituto Nacional de Padrões e Tecnologia (NIST) dos Estados Unidos publicou requisitos de senha aprimorados. Os padrões do NIST destinam-se a aplicações governamentais, mas também podem servir de padrão para outros setores.
+
+° As senhas devem ter no minimo oito caracteres, mas não mais de 64 carateres;
+° Senhas comuns e facilmente adivinhadas, como 'senha' ou 'abc123' não devem ser usadas;
+° Não deve haver regras de composição, como ter que incluir letras secretas e minusculas e numeros;
+° Os usuarios devem poder ver a senha ao digitar, para ajudar a melhorar os resultados;
+° Todos os caracteres e espaçoes devem ser permitidos;
+° Não deve haver dicas de senha;
+° Não deve haver periodo de expiração de senha;
+° Não deve haver autenticação baseada em conhecimento, como fornecer respostas a perguntas secretas ou verificar o historico de transações.
 
  
-
-
-
-
-
-
-
-
-
-
 
 
 
