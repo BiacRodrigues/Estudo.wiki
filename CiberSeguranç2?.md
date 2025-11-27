@@ -260,18 +260,38 @@ O Instituto Nacional de Padrões e Tecnologia (NIST) dos Estados Unidos publicou
 ° Não deve haver periodo de expiração de senha;
 ° Não deve haver autenticação baseada em conhecimento, como fornecer respostas a perguntas secretas ou verificar o historico de transações.
 
+                                           O que é criptografia?
  
+Criptografia é o processo de converter informações em um formato no qual pessoas não autorizadas não possam lê-las. Somente uma pessoa confiável, autorizada com a chave secreta ou uma senha pode descriptografar os dados e acessá-los em sua forma original.Observe que a criptografia em si não impede que alguém intercepte os dados. Ele só pode impedir que uma pessoa não autorizada veja ou acesse o conteúdo. Na verdade, alguns criminosos podem decidir simplesmente criptografar seus dados e torná-los inutilizáveis até que você pague um resgate.
+
+                                       Como você criptografa seus dados?
+Programas de software são usados para criptografar arquivos, pastas e, até mesmo, unidades inteiras.
+
+O EFS (Encrypting File System, Sistema de Criptografia de Arquivos) é uma característica do Windows que pode criptografar dados. Ele está diretamente vinculado a uma conta de usuário específica e somente o usuário que criptografa os dados poderá acessá-los depois de criptografados usando EFS.
+
+ Etapa 1 : Selecione um ou mais arquivos ou pastas;
+ Etapa 2 : Clique com o botão direito nos dados selecionados e vá para 'Propriedades';
+ Etapa 3 : Localize e clique em "Avançado";
+ Etapa 4 : Marque a caixa de seleção 'Criptografar conteudo para proteger os dados';
+ Etapa 5 : Os arquivos e pastas criptografados com EFS são exibidos em verde.
+
+                                              Faça backup de seus dados
+
+Ter um backup pode evitar a perda de dados insubstituíveis. Para fazer backup dos dados corretamente, você precisará de um local de armazenamento adicional para os dados e deve copiar os dados para esse local regularmente.
+
+Rede Residencial : Armazenar seus dados localmente significa que voce tem total controle deles;
+
+Local secundário : Você pode copiar todos os seus dados para um dispositivo de armazenamento conectado à rede (NAS), um disco rígido externo simples ou talvez até mesmo fazer backup de pastas importantes em pen drives, CDs, DVDs ou fitas. Neste cenário, você é o proprietário dos dados e é totalmente responsável pelo custo e manutenção do equipamento do dispositivo de armazenamento;
+
+A Nuvem :  Você pode assinar um serviço de armazenamento em nuvem, como o Amazon Web Services (AWS). O custo desse serviço vai depender da quantidade de espaço de armazenamento que você precisa, então você pode precisar ser mais seletivo em relação aos dados de backup. Você terá acesso aos seus dados de backup contanto que tenha acesso à sua conta. Um dos benefícios de usar um serviço de armazenamento em nuvem é que seus dados estão seguros no caso de falha de um dispositivo de armazenamento ou se você enfrentar uma situação extrema, como um incêndio ou roubo.
+
+                                           Como você exclui os dados permanentemente?
+Você já teve que excluir dados ou se livrar de um disco rígido? Em caso afirmativo, você tomou alguma precaução para proteger os dados e evitar que caiam em mãos erradas?
 
 
+1 Opção: Para apagar dados para que não sejam mais recuperaveis, eles devem ser sbustituidos por ins e zeros varias vezes, usando ferramentas projetadas expecificamente para fazer exatamente isso. O SDelete da Microsoft afirma ter a capacidade de remover arquivos confidenciais completamente. Shred para linux e Secure Empty Trash para Mac OS X afirmam fornecer um serviço semelhante.
 
-
-
-
-
-
-
-
-
+2 Opção : A unica maneira de ter a certeza de que os dados ou arquivos não são recuperaveis é destruir fisicamente o disco rigido ou o dispositivo de amarzenamento. Muitos criminosos se valeram de arquivos criminosos se valeram de arquivos considerados impenetraveis ou irrecuperaveis!
 
 
 
