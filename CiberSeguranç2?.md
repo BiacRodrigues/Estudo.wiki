@@ -361,11 +361,25 @@ Antivirus e Antimalware: Esses sistemas usam assinaturas ou analises comportamen
 
 Outros Dispositovos de Segurança: Outros dispositivos de segurança para web e e-mail, dispositivos de descriptografia, servidores de controle de acesso de clientes e sistemas de gerenciamento de segurança.
 
+                                      Firewalls
 
+Em redes de computadores, um firewall é projetado para controlar ou filtrar quais comunicações são permitidas dentro e quais são permitidas fora de um dispositivo ou rede. Um firewall pode ser instalado em um único computador com o objetivo de proteger aquele computador (firewall baseado em host) ou pode ser um dispositivo de rede autônomo que protege uma rede inteira de computadores e todos os dispositivos host nessa rede (firewall baseado em rede). À medida que os ataques a computadores e redes se tornaram mais sofisticados, novos tipos de firewalls foram desenvolvidos, com finalidades diferentes.
 
+Firewall de Camada de Rede: Isso filtra as comunicações com base nos endereços IP origem e destino;
 
+Firewall da Camada de Transporte: Filtrar as comunicações com base nas portas de dados de origem e destino, bem como nos estados de conexão;
 
+Firewall da Camada de Aplicação: Filtra as comunicações de acordo com um aplicativo, programa ou serviço.
 
+Firewall Sensivel ao Contexto (Context-Aware): Filtra as comunicações com base no usuario, dispositivo, função, tipo de aplicativo e perfil de ameaça;
+
+Servidor Proxy: Filtra Solicitações de conteudo da web, como URLs, nomes de dominio e tipos de midia;
+
+Servidor Proxy : Colocados na frente de servidores web, os servidores proxy reversos protegem, ocultam, descarregam e distribuem o acesso aos servidores web.
+
+Network Address Translation (NAT) Firewall: Este firewall oculta ou mascara os endereços privados dos hosts da rede.
+
+Firewaal baseado em Host: Filtra portas e chamadas de serviço do sistema em um único sistema operacional de computador.
 
 
 
