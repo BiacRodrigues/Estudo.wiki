@@ -158,6 +158,17 @@ Meltdown e Spectre: Eles são duas vulnerabilidades hardware que afetam quase to
 
 
 
+
+
+
+
+
+
+
+
+
+
+
                                                                    Vulnerabilidades de Software
 
 As vulnerabilidades de software geralmente são alteradas por erros no sistema operacional ou no código do aplicativo. A vulnerabilidade SYNful Knock permitiu que os invasores ganhassem o controle de roteadores de nivel empresarial, como os roteadores Cisco ISR antigos, dos quais poderiam monitorar toda a comunicação de rede e infectar outros dispositivos de rede. 
@@ -292,6 +303,72 @@ Você já teve que excluir dados ou se livrar de um disco rígido? Em caso afirm
 1 Opção: Para apagar dados para que não sejam mais recuperaveis, eles devem ser sbustituidos por ins e zeros varias vezes, usando ferramentas projetadas expecificamente para fazer exatamente isso. O SDelete da Microsoft afirma ter a capacidade de remover arquivos confidenciais completamente. Shred para linux e Secure Empty Trash para Mac OS X afirmam fornecer um serviço semelhante.
 
 2 Opção : A unica maneira de ter a certeza de que os dados ou arquivos não são recuperaveis é destruir fisicamente o disco rigido ou o dispositivo de amarzenamento. Muitos criminosos se valeram de arquivos criminosos se valeram de arquivos considerados impenetraveis ou irrecuperaveis!
+
+                                   Compreensão dos termos
+
+Os Termos de Serviço incluirão várias seções, desde direitos e responsabilidades do usuário a isenções de responsabilidade e termos de modificação de conta.
+
+Politica de Uso de Dados: A política de uso de dados descreve como o provedor de serviços coletará, usará e compartilhará seus dados.
+
+Configuração de Privacidade: As configurações de privacidade permitem controlar quem vê informações sobre você e quem pode acessar seus dados de perfil ou de conta.
+
+Politica de Segurança: A política de segurança descreve o que a empresa está fazendo para proteger os dados obtidos de você.
+
+
+                                  Antes de se inscrever
+
+Quais fatores você deve considerar antes de se inscrever em um serviço on-line?
+
+° Voce ja leu os termos de serviço ?
+° Quais são os seus direitos em relação aos seus dados ?
+° O que o provedor pode fazer com os dados dos quais voce fez upload ?
+° Voce pode solicitar uma copia dos dados?
+° O que acontece com seus dados depois que voce fecha sua conta ?
+
+                                   Autenticação de dois fatores
+
+Serviços on-line populares, como Google, Facebook, Twitter, LinkedIn, Apple e Microsoft, usam autenticação de dois fatores para adicionar uma camada extra de segurança nos logins de conta.
+
+Além de seu nome de usuário e senha ou número de identificação pessoal (PIN), a autenticação de dois fatores requer um segundo token para verificar sua identidade. Pode ser:
+
+objeto físico, como um cartão de crédito, telefone celular ou fob (chave de segurança)
+varredura biométrica, como impressão digital ou reconhecimento facial e de voz
+código de verificação enviado por SMS ou e-mail.
+
+                          Autorização Aberta
+
+Autorização Aberta (OAuth) é um protocolo padrão aberto que permite que você use suas credenciais para acessar aplicativos de terceiros sem expor sua senha.
+
+Você está ansioso para se inscrever no curso de segurança da Cisco “Cybersecurity Essentials”, desta série, para ajudá-lo a desenvolver sua carreira. Mas você deve estar conectado ao portal de eLearning para fazer isso.
+
+Você não consegue se lembrar dos detalhes de login, mas tudo bem. O portal oferece a opção de fazer login usando suas credenciais em um site de mídia social como o Facebook ou através de outra conta como o Google.
+
+Então, em vez de precisar redefinir os detalhes de login, faça login no portal de eLearning usando suas contas de mídia social atuais e inscreva-se no próximo curso com facilidade. Você não pode esperar para começar!
+
+                        Dispositivos de segurança
+
+Os dispositivos de segurança podem ser dispositivos independentes, como um roteador ou ferramentas de software que são executados em um dispositivo de rede. Eles se enquadram em seis categorias gerais.
+
+Roteadores: Embora os roteadores sejam usados principalmente para interconectar varios segmentos de rede, eles geralmente oferecem recursosn basicos de filtragem de trafego. Essas informações podem ajuda-lo a definir quais computadores de um determinado segmento de rede pode se comunucar com quais segmentos de rede.
+
+Firewalls: Eles podem analisar melhor o trafego de rede e identificar comportamentos mal-tencionados que precisam ser bloqueados. Os Firewalls podem ter politicas de segurança sofisticadas aplicadas ao trafego que passa por eles.
+
+Sistemas de Prevenção de Invasão: Os sistemas IPS usam um conjunto de assinaturas de trafego que correspondem bloqueiam trafego e ataques mal-intencionados.
+
+Redes Privadas Virtuais (VPN): Os sistemas de VPN permitem que os funcionarios remotos usem tunel criptografado seguro em seus computadores moveis e se conectam com segurança á rede da empresa. Os sistemas de VPN tambem podem interconectar com segurança filiais com a rede da central.
+
+Antivirus e Antimalware: Esses sistemas usam assinaturas ou analises comportamentais das aplicações para identificar e bloquear a execução de codigos mal-itencionados.
+
+Outros Dispositovos de Segurança: Outros dispositivos de segurança para web e e-mail, dispositivos de descriptografia, servidores de controle de acesso de clientes e sistemas de gerenciamento de segurança.
+
+
+
+
+
+
+
+
+
 
 
 
