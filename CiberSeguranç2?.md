@@ -148,27 +148,6 @@ Esse tipo de ataque afeta o fisico da maquina. Por exemplo a memoria RAM consite
 
 Meltdown e Spectre: Eles são duas vulnerabilidades hardware que afetam quase todas as unidades de processamento central (CPUs). Os invasores que exploram essas vulnerabilidades podem ler toda a memoria de um determinado sistema (Melldown), bem como os dados manipulados outra aplicações(spectre). As explorações de vulnerabilidade meltdown e spectre são conhecidos como ataques de canal lateral( as informações são obtivos com implementarção de um sistema de computador). Eles tem a capacidade de comprometer grandes quantidades de dados de memoria, por que os ataques podem ser executados varios vezes em um sistema com muito pouca possibilidade de falha ou outro erro.
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
                                                                    Vulnerabilidades de Software
 
 As vulnerabilidades de software geralmente são alteradas por erros no sistema operacional ou no código do aplicativo. A vulnerabilidade SYNful Knock permitiu que os invasores ganhassem o controle de roteadores de nivel empresarial, como os roteadores Cisco ISR antigos, dos quais poderiam monitorar toda a comunicação de rede e infectar outros dispositivos de rede. 
@@ -380,6 +359,115 @@ Servidor Proxy : Colocados na frente de servidores web, os servidores proxy reve
 Network Address Translation (NAT) Firewall: Este firewall oculta ou mascara os endereços privados dos hosts da rede.
 
 Firewaal baseado em Host: Filtra portas e chamadas de serviço do sistema em um único sistema operacional de computador.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+                                      Varredura de portas
+
+Na rede, cada aplicativo executado em um dispositivo recebe um identificador ou número de porta. Esse número da porta é usado em ambas as extremidades da transmissão para que os dados certos sejam passados ​​ao aplicativo correto. A varredura de portas é um processo de sondar um computador, servidor ou outro host de rede em busca de portas abertas. Ele pode ser usado maliciosamente como uma ferramenta de reconhecimento para identificar o sistema operacional e os serviços em execução em um computador ou host, ou pode ser usado sem causar danos a um administrador de rede para verificar as políticas de segurança da rede.
+
+Baixe e inicie uma ferramenta de varredura de portas como [Zenmap](https://nmap.org/zenmap/). Digite o endereço IP do seu computador, escolha um perfil de varredura padrão e pressione “scan”.
+
+A varredura irá relatar todos os serviços em execução, como serviços da Web ou de e-mail e seus números de porta.                                         
+
+A verificação também irá relatar uma das seguintes respostas:
+
+1. “Aberto” ou “Aceito” significa que a porta ou o serviço em execução no computador pode ser acessado por outros dispositivos de rede.
+
+2. “Fechado”, “Negado” ou “Não atende” significa que a porta ou o serviço não está sendo executado no computador e, portanto, não pode ser explorado.
+
+3. “Filtrado”, “Descartado” ou “Bloqueado” significa que o acesso à porta ou ao serviço é bloqueado por um firewall e, portanto, não pode ser explorado. 
+
+Para executar uma verificação de porta de fora da rede, você precisará executá-la no firewall ou no endereço IP público do roteador.
+
+Insira a pergunta "qual é o meu endereço IP?" em um mecanismo de pesquisa como o Google para descobrir essas informações.
+
+Acesse o [Nmap Online Port Scanner](https://hackertarget.com/nmap-online-port-scanner/), digite seu endereço IP público na caixa de entrada e pressione “Quick Nmap Scan”. Se a resposta estiver aberta para as portas 21, 22, 25, 80, 443 ou 3389, provavelmente o encaminhamento de porta foi habilitado em seu roteador ou firewall e você está executando servidores em sua rede privada.
+
+                   Sistemas de detecção e prevenção de intrusos.
+
+Sistemas de detecção de intrusão (IDSs) e sistemas de prevenção de intrusão (IPSs) são medidas de segurança implantadas em uma rede para detectar e prevenir atividades maliciosas.
+
+Sistemas de Detecção de Intrusão (IDS): Pode ser um disposistivo de rede dedicado ou uma das varias ferramentas em servidor, firewall ou ate mesmo um sistema operacional de comutador host, como Windows ou Linux, que faz a varredura de dados em um baco de dados de regras ou assinaturas de ataque, em busca de trafego malicioso.
+
+Se uma correnspondencia for detectada, o IDS registrará a detecção de registro e criará um alerta para um administrador de rede. Ela não tomará nenhuma ação e, portanto, não impedirá que os ataques aconteça,. O trabalho do IDS é de detectar, registrar e relatar.
+
+A varredura realizada pelo IDS deixa a rede mais lenta( conhecido como latencia). Para se prevenir o atraso de rede, um IDS é geralmente colocado off-lene, separado trafego de rede regular. Dados são copiados ou espelhados por um switch e então encaminhados para IDS para a detecção off-line.
+
+Sistemas de Prevenção de Intrusão(IPS): Um IPS pode bloquear ou negar trafego com base em uma regra positiva ou correspondencia de assinatura. Um dos sistemas mais conhecidos de IPS/IDS é o Snort. A versão comercial do Snort é o Sourcefire da cisco. A Soucefire pode realizar analise de trafego e porta em tempo real, registro, pesquisa e correspondencia de conteudo, bem como detectar sondas, ataques e executar varreduras de porta. Ele tambem se integra com outras ferramentas de terceiros para relatorios, desempenho e analise de log.
+
+                                 Detecção em tempo real
+
+A detecção de ataques em tempo real requer a verificação ativa de ataques usando firewall e dispositivos de rede IDS/IPS. A detecção de malware de cliente e servidor de próxima geração com conexões a centros de ameaças globais online também deve ser usada. Atualmente, os softwares e dispositivos de varredura ativos devem detectar anomalias de rede usando a detecção de comportamento e análise baseada em contexto.
+
+DDoS é uma das maiores ameaças de ataque que requer detecção e resposta em tempo real. Para muitas organizações, ataques DDoS que ocorrem regularmente prejudicam os servidores da Internet e a disponibilidade da rede. Esses ataques são extremamente difíceis de se defender porque os ataques se originam de centenas, até mesmo milhares, de hosts zumbis, e os ataques aparecem como tráfego legítimo.
+
+                                 Proteção contra Malware
+
+Uma forma de se defender contra ataques de dia zero e ameaças persistentes avançadas (APTs) é usar uma solução empresarial de detecção de malware, como o Advanced Malware Protection (AMP) Threat Grid da Cisco.
+
+AMP é um software cliente/servidor que pode ser implantado em host endpoints, como um servidor autônomo ou em outros dispositivos de segurança de rede. Ele analisa milhões de arquivos e os correlaciona com centenas de milhões de outros artefatos de malware analisados para comportamentos que revelam um APT. Isso proporciona uma visão geral de ataques, de campanhas e de distribuição de malware.
+
+ Equipe do SOC(Centro de Operações de Segurança): O Threat Grid permite que a equipe do Cisco Secure Operations Center colete dados mais precisos e úteis.
+
+Equipe de Resposta a Incidentes: A equipe de resposta a incidentes, portanto, tem acesso a informações forenses confiáveis que permitem analisar e entender comportamentos suspeitos com mais rapidez.
+
+Equipe de Inteligencia de Ameaças:Usando essa análise, a equipe de inteligência de ameaças pode melhorar proativamente a infraestrutura de segurança da empresa.
+
+Equipe de Engenharia de Infraestrutura de Segurança:No geral, a equipe de engenharia de infraestrutura de segurança é capaz de consumir e agir com base nas informações de ameaças com mais rapidez, geralmente de forma automatizada.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
