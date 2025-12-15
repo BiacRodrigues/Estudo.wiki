@@ -427,32 +427,114 @@ Equipe de Inteligencia de Ameaças:Usando essa análise, a equipe de inteligênc
 
 Equipe de Engenharia de Infraestrutura de Segurança:No geral, a equipe de engenharia de infraestrutura de segurança é capaz de consumir e agir com base nas informações de ameaças com mais rapidez, geralmente de forma automatizada.
 
+                                Segurança baseada em comportamento
 
+Um comportamento baseado em comportamento é uma forma de detecção de ameaças que envolve a captura e análise do fluxo de comunicação entre um usuário na rede local e um destino local ou remoto. Quaisquer alterações nos padrões normais de comportamento são consideradas anomalias e podem indicar um ataque.
 
+Armadilhas de Honeypot(mel): È uma ferramenta de detecção baseada em comportamento que atrai o invasor apelando para seu padrão previsto de comportamento malicioso. Quando o invasor estiver dentro do honeypot, o administrador da rede poderá capturar, registrar e analisar  o comportamento dele para que possa contruir uma defesa melhor.
 
+Arquitetura da Solução Cisco Cyber Threat Defense: Esta arquitetura de segurança usa detecção e indicadores baseados em comportamento para fornecer maior visibilidade de contexto e controle. O objetivo e saber quem esta realizando o ataque, que tipo de ataque ele esta realizando onde, quando e como o ataque esta ocorrendo. Essa arquitetura de segurança usa muitas tecnologias de segurança para atigir esse objetivo.
 
+                                     NetFlow
 
+A tecnologia NetFlow é usada para coletar informações sobre os dados que fluem através de uma rede, incluindo quem e quais dispositivos estão na rede, e quando e como os usuários e dispositivos acessam a rede.
 
+O NetFlow é um componente importante na análise e detecção baseada em comportamento. Switches, roteadores e firewalls fornecidos com NetFlow podem relatar informações sobre a entrada, saída e passagem de dados pela rede. 
 
+Essas informações são enviadas para coletores do NetFlow que coletam, armazenam e analisam dados do NetFlow, que podem ser usadas para estabelecer comportamentos de linha de base em mais de 90 atributos, como endereço IP de origem e destino.
 
+                                     teste de penetração
 
+O teste de penetração, conhecido como pen test, é o ato de avaliar um sistema de computador, uma rede ou uma empresa em busca de vulnerabilidades de segurança. Um pen test busca violar sistemas, pessoas, processos e códigos para descobrir vulnerabilidades que podem ser exploradas. Essas informações são usadas para melhorar as defesas do sistema e garantir que ele possa resistir a ataques cibernéticos no futuro. A baixo segue as 5 etapas do Pen test:
 
+Etapa 1: Planejamento - O pen tester coleta o máximo de informações possíveis sobre um sistema ou rede de destino, suas vulnerabilidades e exploits potenciais para usar contra ele. Isso envolve a realização de pesquisas de vulnerabilidade e reconhecimento passivo ou ativo (footprinting).
 
+Etapa 2: Varredura - O pen tester realiza o reconhecimento ativo para investigar um sistema ou rede de destino e identificar possíveis pontos fracos que, se explorados, podem dar acesso ao invasor. O reconhecimento ativo pode incluir:
 
+° Varredura de porta para identificar possíveis pontos de acesso em um sistema de destino
+° Verificação de vulnerabilidades para identificar possíveis vulnerabilidades exploráveis ​​de um determinado alvo
+° Estabelecer uma conexão ativa com um destino (enumeração) para identificar a conta do usuário, do sistema e do administrador.
 
+Etapa 3: Obter Acesso - O pen tester tentará obter acesso a um sistema de destino e detectar o tráfego de rede, usando vários métodos para explorar o sistema, incluindo:
 
+° Lançar um exploit com um payload no sistema
+° Violar barreiras físicas e ativas
+° Engenharia social
+° Explorando vulnerabilidades de sites
+° Explorando vulnerabilidades ou configurações incorretas de software e hardware
+° Violar a segurança dos controles de acesso
+° Quebra Wi-Fi com criptografia falha.
 
+Etapa 4: Manter o Acesso: O pen tester manterá o acesso ao alvo para descobrir quais dados e sistemas são vulneráveis ​​à exploração. É importante que não sejam detectados, normalmente utilizando backdoors, cavalos de Tróia, rootkits e outros canais encobertos para ocultar a sua presença. Quando essa infraestrutura estiver em vigor, o pen tester exigirá a coleta dos dados que eles consideram importantes.
 
+Etapa 5: Analise e Geração de Relatorios - O pen tester fornecerá feedback por meio de um relatório que recomenda atualizações de produtos, políticas e treinamento para melhorar a segurança de uma empresa.
 
+                                    Redução do impacto
+Embora a maioria das empresas hoje esteja ciente das ameaças de segurança comuns e se esforce consideravelmente para evitá-las, nenhum conjunto de práticas de segurança é infalível. Portanto, as empresas devem estar preparadas para conter os danos caso ocorra uma violação de segurança. E devem agir rápido!
 
+Comunicar o Problema: A comunicação cria transparência, o que é fundamental neste tipo de situação. Internamente, todos os funcionários devem ser informados e um plano de ação claro deve ser comunicado. Externamente, todos os clientes devem ser informados através de comunicação direta e anúncios oficiais.
 
+Ser Sincero e Responsavel: Responda à violação de forma honesta e genuína, assumindo a responsabilidade onde a empresa é culpada.
 
+Forneça os Detalhes: Esteja aberto e explique por que a violação ocorreu e quais informações foram comprometidas. Em geral, espera-se que as organizações cuidem de todos os custos do cliente associados aos serviços de roubo de identidade necessários como resultado de uma violação de segurança.
 
+Encontre a Causa: Tome medidas para entender o que causou e facilitou a violação. Isso pode envolver a contratação de especialistas forenses para pesquisar e descobrir os detalhes.
 
+Aplicar Lições Aprendidas: Certifique-se de que todas as lições aprendidas em investigações forenses sejam aplicadas para evitar violações semelhantes no futuro.
 
+Verificar, e Verificar Novamente: Os invasores, muitas vezes, tentarão deixar um backdoor para facilitar futuras violações. Para evitar que isso aconteça, certifique-se de que todos os sistemas estejam limpos, não haja backdoors instalados e nada mais tenha sido comprometido.
 
+Eduque: Conscientizar, treinar e educar funcionários, parceiros e clientes sobre como prevenir violações futuras.
 
+                             O que é gerenciamento de risco?
 
+O gerenciamento de riscos é o processo formal de identificação e avaliação contínuas dos riscos para reduzir o impacto das ameaças e vulnerabilidades. Você não pode eliminar completamente o risco, mas pode determinar níveis aceitáveis ponderando o impacto de uma ameaça com o custo de implementação de controles para mitigá-la. O custo de um controle nunca deve ser maior que o valor do ativo que você está protegendo.
+
+Define o Risco: Identifique as ameaças que aumentam o risco. As ameaçãs podem incluir porcessos, produtos, ataques, possivel falha ou interrupção de serviços, percepção negativa de reputação de uma empresa, possivel responsabilidade legal perda de propriedade intelectual.
+
+Classifique o Risco: Determine a gravidade que cada ameaça representa. Por exemplo, algumas ameaças podem paralisar toda uma empresa, enquanto outras podem ser apenas pequenos incovenientes. O Risco pode ser priozado ao avaliar o impacto financeiro ou impacto escalado na operação de uma organização.
+
+Responda ao Risco: Desenvolver um plano de ação para reduzir a exposição geraç aos riscos da empresa detalhando onde os riscos podem ser eliminados, mitigados, transferidos ou aceitos.
+
+Monitore os Riscos: Analise continuamente qualquer risco reduzindo por meio de ações de eliminação, mitigação ou transferencia. Lembre-se, nem todos os riscos podem ser eliminados, então voce pode precisará monitorar atentamente todas as ameaças que foram aceitas.
+
+                                        O CSIRT da Cisco
+
+Muitas empresas de grande porte têm uma equipe de resposta a incidentes de segurança computacional (CSIRT-Computer Security Incident Response Team) para recepção, análise e resposta de incidentes de segurança de computador. O Cisco CSIRT vai um passo além e fornece avaliação proativa de ameaças, planejamento de mitigação, análise de tendências de incidentes e revisão da arquitetura de segurança em um esforço para prevenir a ocorrência de incidentes de segurança.
+
+O CSIRT da Cisco tem uma abordagem proativa, colaborando com o Forum of Incident Response and Security Teams (FIRST), National Safety Information Exchange (NSIE), Defense Security Information Exchange (DSIE) e o DNS Operations Analysis and Research Center (DNS-OARC ) para garantir que estejamos atualizados com os novos desenvolvimentos.
+
+Existem várias organizações CSIRT nacionais e públicas, como a Divisão CERT do Software Engineering Institute da Carnegie Mellon University, que estão disponíveis para ajudar as organizações e CSIRTs nacionais a desenvolver, operar e melhorar suas capacidades de gerenciamento de incidentes.
+
+                                     Cartilha de segurança
+Uma das melhores maneiras de se preparar para uma violação de segurança é evitá-la. As empresas devem fornecer orientação sobre:
+
+como identificar os riscos de segurança digital para sistemas, ativos, dados e recursos
+a implementação de proteções e treinamento de pessoal
+um plano de resposta flexível que minimiza o impacto e os danos em caso de violação de segurança
+as medidas e os processos de segurança que precisam ser implementados após uma violação de segurança.
+Todas estas informações devem ser compiladas em um manual de segurança.
+
+Segurança Manual de atividades: Um manual de segurança é um conjunto de consultas ou relatorios que descrevem um processo padronizado de detecção e resposara a incidentes.  Idealmente, um manual de segurança deve:
+
+° Destacar como identificar e automatizar a resposta a ameaças comuns, como detecção de maquinas infectadas por malware, atividade de rede suspeita ou tentativas de autenticação irregular.
+° Descrever e definir claramente o trafego de entrada e saida.
+° Fornecer informações resumidas, incluindo tendencias, estatisticas e contagens.
+° Fornecer acesso utulizavel e rapido as principais estatisticas e metricas.
+° Correlacionar eventos em todas as fontes de dados relevantes
+
+                 Ferramentas para prevenção e detecção de incidentes
+
+Um Sistema Security information and event management (SIEM) coleta e analisa aletas de segurança, logs e outros dados historicos e em tempo real de dispositivos de segurança na rede para facilitar a detecção precoce de ataques cibernéticos.
+
+Um sistema de Data Loss Prevention (DLP) é projetando para impedir que os dados confidenciais sejam roubados ou escapem de uma rede. Ele monitora e protege os dados em tres estados diferentes: Dados em Uso(dados sendo acessados por um usuario), Dados em Movimento (dados que viajam pela rede) e Dados Inativos (dados armazenandos em uma rede ou dispositivo de computador).
+
+                                   Falar por falar
+
+° Um IPS pode bloquear ou negar o tráfego com base em uma regra positiva ou correspondência de assinatura.
+° Um IDS verifica os dados em um banco de dados de regras ou assinaturas de ataque, em busca de tráfego malicioso.
+° Um DLP é projetado para impedir que dados confidenciais sejam roubados ou escapem de uma rede 
+° Um SIEM coleta e analisa alertas de segurança, logs e outros dados históricos e em tempo real de dispositivos de segurança na rede.
 
 
 
