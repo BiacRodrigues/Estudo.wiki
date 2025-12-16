@@ -536,21 +536,30 @@ Um sistema de Data Loss Prevention (DLP) é projetando para impedir que os dados
 ° Um DLP é projetado para impedir que dados confidenciais sejam roubados ou escapem de uma rede 
 ° Um SIEM coleta e analisa alertas de segurança, logs e outros dados históricos e em tempo real de dispositivos de segurança na rede.
 
+                            Questões jurídicas em segurança cibernética
+              
+Para se proteger contra ataques, os profissionais de cibersegurança devem ter as mesmas habilidades dos invasores. No entanto, os profissionais de cibersegurança usam suas habilidades dentro dos limites da lei.
 
+Questões jurídicas pessoais: No trabalho ou em casa, você pode ter a oportunidade e as habilidades de hackear o computador ou a rede de outra pessoa. Mas há um ditado antigo: "Só porque você pode, não significa que você deveria". A maioria dos hacks deixa rastros, que podem ser rastreados até você.
+Os profissionais de cibersegurança desenvolvem muitas habilidades, que podem ser usadas de forma positiva ou ilegal. Há sempre uma demanda enorme por aqueles que escolhem usar suas habilidades digitais dentro dos limites legais.
 
+Questões jurídicas corporativas: A maioria dos países tem leis de segurança digital em vigor, que empresas e organizações devem cumprir. Em alguns casos, se você violar as leis de segurança cibernética enquanto faz seu trabalho, a organização pode ser punida e você pode perder seu emprego. Em outros casos, você pode ser processado, multado e possivelmente condenado.
+Em geral, se você não tiver certeza se uma ação ou comportamento pode ser ilegal, assuma que é ilegal e não o faça. Sempre verifique com o departamento jurídico ou de RH da empresa.
 
+Direito internacional e Cibersegurança: A lei internacional de cibersegurança é um campo em constante evolução. Os ataques cibernéticos ocorrem no ciberespaço, um espaço eletrônico criado, mantido e de propriedade de entidades públicas e privadas. Não há limites geográficos tradicionais no ciberespaço. Para complicar ainda mais os problemas, é muito mais fácil mascarar a origem de um ataque na guerra cibernética do que na guerra convencional.
+A sociedade global ainda está debatendo a melhor forma de lidar com o ciberespaço. A prática do país, opinio juris (um sentimento em nome de um país de que está sujeito à lei em questão) e quaisquer tratados elaborados irão moldar a lei internacional de cibersegurança.
 
+                                 Certificações profissionais
 
+° Cisco Certified Support Techician(CCST) Cibersegurança
 
+° CompTIA Security :Esta é uma certificação de segurança básica que atende aos requisitos da Diretiva 8570.01-M do Departamento de Defesa dos EUA, que é um item importante para quem procura trabalhar em segurança de TI para o governo federal.
 
+° Hacker Etico Certificado pelo EC-Council (CEH-Certified Ethical Hacker): Esta certificação testa sua compreensão e conhecimento de como procurar fraquezas e vulnerabilidades em sistemas alvo usando o mesmo conhecimento e ferramentas de um hacker malicioso, mas de maneira legal e legítima.
 
+° ISC2 Certified Information Systems Security Professional (CISSP):Essa é a certificação de segurança mais conhecida e reconhecida. Para fazer o exame, você precisa ter pelo menos cinco anos de experiência relevante no setor.
 
-
-
-
-
-
-
+° Cisco Certified CyberOps Associante: Essa certificação valida as habilidades exigidas dos analistas de cibersegurança de nível de associado nos centros de operações de segurança.
 
 
 
